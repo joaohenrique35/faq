@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FAQ sobre Sono</title>
+  <style>
+    :root {
+      --bg-color: #0f172a;
+      --card-bg: #1e293b;
+      --accent-color: #38bdf8;
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --hover-bg: #334155;
+      --border-color: #334155;
+      --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-color);
+      background-image: radial-gradient(circle at top right, #1e293b, transparent),
+                        radial-gradient(circle at bottom left, #1e293b, transparent);
+      background-attachment: fixed;
+      padding: 40px 20px;
+      color: var(--text-primary);
+      line-height: 1.6;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 50px;
+      font-size: 2.5rem;
+      font-weight: 800;
+      background: linear-gradient(to right, #38bdf8, #818cf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -0.025em;
+    }
+
+    .faq-container {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .faq-item {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .faq-item:hover {
+      border-color: var(--accent-color);
+      transform: translateY(-2px);
+    }
+
+    .faq-question {
+      padding: 20px 24px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 1.1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background-color 0.2s ease;
+    }
+
+    .faq-question:hover {
+      background-color: var(--hover-bg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      padding: 0 24px;
+      background-color: rgba(15, 23, 42, 0.3);
+    }
+
+    .faq-answer p {
+      padding: 20px 0;
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    .faq-item.active {
+      border-color: var(--accent-color);
+      box-shadow: 0 0 20px rgba(56, 189, 248, 0.15);
+    }
+
+    .faq-item.active .faq-question {
+      color: var(--accent-color);
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 600px;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .arrow {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), color 0.3s ease;
+    }
+
+    .faq-item.active .arrow {
+      transform: rotate(90deg);
+      color: var(--accent-color);
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 30px 15px;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+      }
+
+      .faq-question {
+        padding: 16px 20px;
+        font-size: 1rem;
+      }
+
+      .faq-answer p {
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Perguntas e Respostas sobre Sono</h1>
+  <div class="faq-container">
+
+    <!-- Inserindo as 20 perguntas -->
+    <div class="faq-item"><div class="faq-question">1. Por que o sono é tão importante para o corpo?<span class="arrow">▶</span></div><div class="faq-answer"><p>O sono ajuda na recuperação física, na consolidação da memória e no equilíbrio dos hormônios que regulam o humor e o metabolismo.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">2. Qual é a quantidade ideal de horas de sono por noite?<span class="arrow">▶</span></div><div class="faq-answer"><p>Depende da idade:<br>- Adultos: 7 a 9 horas.<br>- Adolescentes: 8 a 10 horas.<br>- Crianças: 9 a 12 horas.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">3. O que acontece no cérebro durante o sono?<span class="arrow">▶</span></div><div class="faq-answer"><p>O cérebro processa memórias, elimina toxinas e fortalece conexões neurais essenciais para aprendizado e criatividade.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">4. O que pode causar insônia?<span class="arrow">▶</span></div><div class="faq-answer"><p>Estresse, ansiedade, uso excessivo de eletrônicos antes de dormir, má alimentação e condições médicas como apneia do sono.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">5. Como melhorar a qualidade do sono?<span class="arrow">▶</span></div><div class="faq-answer"><p>Criando uma rotina de sono, evitando telas antes de dormir, mantendo um ambiente escuro e silencioso e evitando cafeína à noite.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">6. O que são ciclos do sono?<span class="arrow">▶</span></div><div class="faq-answer"><p>O sono é dividido em ciclos de 90 minutos que incluem fases leves, profundas e REM (movimento rápido dos olhos), onde ocorrem sonhos.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">7. Como a falta de sono afeta o aprendizado?<span class="arrow">▶</span></div><div class="faq-answer"><p>Dificulta a concentração, reduz a capacidade de retenção de informações e prejudica a criatividade e o pensamento crítico.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">8. É verdade que dormir pouco pode levar ao ganho de peso?<span class="arrow">▶</span></div><div class="faq-answer"><p>Sim! O sono desregulado afeta hormônios como a leptina e grelina, aumentando a fome e favorecendo o ganho de peso.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">9. Como os sonhos influenciam o bem-estar?<span class="arrow">▶</span></div><div class="faq-answer"><p>Os sonhos ajudam no processamento emocional e podem refletir preocupações ou desejos do subconsciente.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">10. O que é a melatonina e como ela afeta o sono?<span class="arrow">▶</span></div><div class="faq-answer"><p>É um hormônio natural produzido pelo corpo que regula o ciclo do sono e é liberado quando estamos em ambientes escuros.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">11. Como o exercício físico influencia o sono?<span class="arrow">▶</span></div><div class="faq-answer"><p>Praticar exercícios regularmente melhora a qualidade do sono, mas evitar treinos intensos perto da hora de dormir é essencial.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">12. O que é a apneia do sono?<span class="arrow">▶</span></div><div class="faq-answer"><p>Um distúrbio em que a respiração para brevemente durante o sono, causando cansaço diurno e riscos para a saúde.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">13. Por que algumas pessoas têm dificuldade para acordar cedo?<span class="arrow">▶</span></div><div class="faq-answer"><p>Pode estar relacionado ao cronotipo, um fator biológico que define se a pessoa é mais ativa de manhã ou à noite.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">14. Como a luz azul das telas afeta o sono?<span class="arrow">▶</span></div><div class="faq-answer"><p>A luz azul inibe a produção de melatonina, dificultando o sono profundo e prejudicando a qualidade do descanso.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">15. O que é o sono REM?<span class="arrow">▶</span></div><div class="faq-answer"><p>É a fase do sono onde ocorrem os sonhos mais vívidos e há grande atividade cerebral, essencial para memória e aprendizado.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">16. Existe uma posição ideal para dormir?<span class="arrow">▶</span></div><div class="faq-answer"><p>Depende da necessidade:<br>- De lado: recomendado para reduzir ronco e melhorar circulação.<br>- De costas: ajuda na postura, mas pode agravar apneia.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">17. Tirar cochilos durante o dia é saudável?<span class="arrow">▶</span></div><div class="faq-answer"><p>Sim! Cochilos de até 30 minutos podem melhorar a energia e o foco, mas cochilos longos podem atrapalhar o sono noturno.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">18. O que acontece se dormir muito?<span class="arrow">▶</span></div><div class="faq-answer"><p>Excesso de sono pode levar à fadiga, reduzir a produtividade e estar associado a condições como depressão.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">19. Como lidar com o jet lag?<span class="arrow">▶</span></div><div class="faq-answer"><p>Expor-se à luz natural, ajustar horários de sono gradualmente antes da viagem e evitar cafeína à noite podem ajudar na adaptação.</p></div></div>
+
+    <div class="faq-item"><div class="faq-question">20. Qual o impacto do sono na saúde mental?<span class="arrow">▶</span></div><div class="faq-answer"><p>O sono regula o humor, previne ansiedade e depressão, melhora a cognição e mantém o equilíbrio emocional.</p></div></div>
+
+  </div>
+
+  <script>
+    const items = document.querySelectorAll('.faq-item');
+    items.forEach(item => {
+      item.querySelector('.faq-question').addEventListener('click', () => {
+        item.classList.toggle('active');
+        items.forEach(i => {
+          if (i !== item) i.classList.remove('active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
